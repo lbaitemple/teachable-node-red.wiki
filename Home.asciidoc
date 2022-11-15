@@ -13,3 +13,4 @@ MOUNTOPTIONS="sync,noexec,nodev,noatime,nodiratime"
 FS_MOUNTOPTIONS="-fstype=vfat,umask=0000"
 
 
+sudo chown -R pi:pi  /media/usb0/
